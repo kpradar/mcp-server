@@ -47,7 +47,7 @@ claude mcp add --transport http kpradar https://mcp.kunpengllm.com/mcp \
       "args": [
         "-y",
         "mcp-remote",
-        https://mcp.kunpengllm.com/mcp",
+        "https://mcp.kunpengllm.com/mcp",
         "--header",
         "Authorization: Bearer YOUR_KPLLM_MCP_KEY"
       ]
