@@ -4,13 +4,13 @@ Official hosted Model Context Protocol (MCP `2025-06-18`) connector for **[KPRad
 
 - **Remote Streamable HTTP Endpoint**: `https://mcp.kunpengllm.com/mcp`
 - **Official MCP Registry ID**: `com.kunpengllm/kpradar`
-- **Interactive Docs & Free API Key (10s Google/GitHub Sign-In)**: [https://kunpengllm.com/mcp-docs.html](https://kunpengllm.com/mcp-docs.html)
+- **Interactive Docs & Free API Key (10s Google/GitHub Sign-In)**: https://kunpengllm.com/mcp-docs.html
 
 ---
 
 ## Quick Setup (Zero Local Scrapers Required)
 
-Unauthenticated `tools/call` requests work out of the box with a **zero-key live sandbox preview** (up to 6 preview calls/hour). To unlock full live search quotas (15 free live calls/month in the `$0` Free Sandbox, no credit card required), claim a personal Bearer key at [https://kunpengllm.com/app#mcp](https://kunpengllm.com/app#mcp).
+Unauthenticated `tools/call` requests work out of the box with a **zero-key live sandbox preview** (up to 6 preview calls/hour). To unlock full live search quotas (15 free live calls/month in the `$0` Free Sandbox, no credit card required), claim a personal Bearer key at https://kunpengllm.com/app#mcp.
 
 ### 1. Cursor IDE (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
 
@@ -19,7 +19,7 @@ Unauthenticated `tools/call` requests work out of the box with a **zero-key live
   "mcpServers": {
     "kpradar": {
       "type": "http",
-      "url": "[https://mcp.kunpengllm.com/mcp](https://mcp.kunpengllm.com/mcp)",
+      "url": "https://mcp.kunpengllm.com/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_KPLLM_MCP_KEY"
       }
@@ -33,7 +33,7 @@ Unauthenticated `tools/call` requests work out of the box with a **zero-key live
 ### 2. Claude Code CLI
 
 ```bash
-claude mcp add --transport http kpradar [https://mcp.kunpengllm.com/mcp](https://mcp.kunpengllm.com/mcp) \
+claude mcp add --transport http kpradar https://mcp.kunpengllm.com/mcp \
   --header "Authorization: Bearer YOUR_KPLLM_MCP_KEY"
 ```
 
@@ -47,7 +47,7 @@ claude mcp add --transport http kpradar [https://mcp.kunpengllm.com/mcp](https:/
       "args": [
         "-y",
         "mcp-remote",
-        "[https://mcp.kunpengllm.com/mcp](https://mcp.kunpengllm.com/mcp)",
+        https://mcp.kunpengllm.com/mcp",
         "--header",
         "Authorization: Bearer YOUR_KPLLM_MCP_KEY"
       ]
@@ -70,7 +70,7 @@ claude mcp add --transport http kpradar [https://mcp.kunpengllm.com/mcp](https:/
 
 ## Links & Benchmarks
 
-- **Live Buyer Stream Sandbox**: [https://kunpengllm.com/](https://kunpengllm.com/)
-- **Alternatives & 2026 ChatGPT GEO Engineering Hub**: [https://kunpengllm.com/alternatives/](https://kunpengllm.com/alternatives/)
-- **Free Web Comment Shadowban Checker**: [https://kunpengllm.com/shadowban-checker.html](https://kunpengllm.com/shadowban-checker.html)
+- **Live Buyer Stream Sandbox**: https://kunpengllm.com/
+- **Alternatives & 2026 ChatGPT GEO Engineering Hub**: https://kunpengllm.com/alternatives/
+- **Free Web Comment Shadowban Checker**: https://kunpengllm.com/shadowban-checker.html
 - **License**: MIT (Client Connector & Configuration)
