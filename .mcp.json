@@ -2,7 +2,7 @@
   "mcpServers": {
     "kpradar": {
       "type": "http",
-      "url": "https://mcp.kunpengllm.com/mcp"
+      "url": "https://mcp.kpradar.com"
     }
   }
 }
